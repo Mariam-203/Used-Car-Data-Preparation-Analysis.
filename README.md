@@ -19,7 +19,7 @@ This project focuses on preparing a used cars dataset for further analysis and m
 - Encoded categorical features using label encoding and one-hot encoding.
 
 ## Dataset
-- **Original dataset:** `used_cars_data.csv`
+- **Original dataset:** `[used_cars_data.csv](https://www.kaggle.com/datasets/ayushparwal2026/cars-dataset/data)`
 - **Processed dataset:** `used_cars_cleaned.csv`
 
 ## How to Run
